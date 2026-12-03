@@ -162,6 +162,48 @@
               </p>
               <a class="card__link" href="Projects/multi-cam-calibration" data-coming-soon>View Project</a>
             </article>
+
+            <article class="card">
+              <h3 class="card__title">VLA Fine-Tuning on Bimanual Teleop Data</h3>
+              <p class="card__desc">
+                LoRA fine-tuned SmolVLA (LeRobot) on the RoboTwin bimanual benchmark (14-DoF),
+                raising average success on 10 held-out tasks from 9% zero-shot to 61% at 45ms per
+                8-step action chunk on an RTX 4090; a residual PPO correction lifted the hardest
+                tasks from 48% to 67%.
+              </p>
+              <a class="card__link" href="Projects/vla-finetuning" data-coming-soon>View Project</a>
+            </article>
+
+            <article class="card">
+              <h3 class="card__title">Humanoid Locomotion RL</h3>
+              <p class="card__desc">
+                Trained a PPO walking policy with 2,048 parallel environments in ~45 minutes,
+                reaching 0.08 m/s velocity-tracking error at 1.0 m/s commanded speed; domain
+                randomization cut the fall rate under 120N pushes from 31% to 4%.
+              </p>
+              <a class="card__link" href="Projects/humanoid-locomotion" data-coming-soon>View Project</a>
+            </article>
+
+            <article class="card">
+              <h3 class="card__title">Action-Conditioned World Model for Manipulation</h3>
+              <p class="card__desc">
+                Dreamer-style RSSM (~8M params) trained on a single laptop GPU, reaching 0.89 SSIM
+                at a 5-step horizon and 76% task success with CEM planning; a policy trained in
+                imagined rollouts hit 80% success in 150k env steps, a 4.3x sample-efficiency gain
+                over model-free SAC.
+              </p>
+              <a class="card__link" href="Projects/world-model-manipulation" data-coming-soon>View Project</a>
+            </article>
+
+            <article class="card">
+              <h3 class="card__title">Self-Supervised Visual Pretraining for Manipulation</h3>
+              <p class="card__desc">
+                VIP-style pretraining of a ResNet-18 encoder on egocentric video; with the encoder
+                frozen, behavior cloning reached 64% success at 25 demonstrations vs. 38% for an
+                ImageNet backbone, and linear-probe pose R² of 0.71 vs. 0.52.
+              </p>
+              <a class="card__link" href="Projects/visual-pretraining" data-coming-soon>View Project</a>
+            </article>
           </div>
         </div>
       </section>
