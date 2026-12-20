@@ -49,6 +49,25 @@ const navIO = new IntersectionObserver(
 
 sections.forEach((s) => navIO.observe(s));
 
+// Project category filter tabs
+const filterTabs = Array.from(document.querySelectorAll(".filter-tab"));
+
+if (filterTabs.length) {
+  const projectCards = Array.from(document.querySelectorAll(".cards .card[data-category]"));
+
+  filterTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      filterTabs.forEach((t) => t.classList.remove("active"));
+      tab.classList.add("active");
+
+      const category = tab.dataset.filter;
+      projectCards.forEach((card) => {
+        card.hidden = category !== "all" && card.dataset.category !== category;
+      });
+    });
+  });
+}
+
 // Coming soon toast for incomplete project links
 const toast = document.getElementById("coming-soon-toast");
 let toastTimer;

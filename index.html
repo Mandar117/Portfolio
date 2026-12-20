@@ -6,7 +6,7 @@
     <title>Mandar Deshmukh: My Portfolio</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body>s
+  <body>
     <!-- Top Nav (like screenshot) -->
     <header class="topbar">
       <div class="container topbar__inner">
@@ -14,7 +14,7 @@
 
         <nav class="nav" aria-label="Primary">
           <a class="nav__link" href="education.html">Education</a>
-          <a class="nav__link" href="index.html#projects">Projects</a>
+          <a class="nav__link" href="projects.html">Projects</a>
           <a class="nav__link" href="experience.html">Work Experience</a>
           <a class="nav__link" href="extracurriculars.html">Extra-curriculars</a>
         </nav>
@@ -77,133 +77,6 @@
                 strong software foundations, practical ML, and real-world robotics constraints.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section id="projects" class="section">
-        <div class="container">
-          <h2 class="title title--center">Robotics & Perception Projects</h2>
-
-          <div class="cards">
-            <article class="card">
-              <h3 class="card__title">ROS2 Middleware</h3>
-              <p class="card__desc">
-                Custom real-time executor and shared-memory transport for ROS2 Humble in C++20:
-                cuts control-loop wake-up delay to 22µs (vs. 154µs stock) and message delivery under
-                load by ~50x, measured across 530,000+ samples.
-              </p>
-              <a class="card__link" href="Projects/ros2-middleware.html">View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Dual-Arm Hand Teleoperation System</h3>
-              <p class="card__desc">
-                Real-time bilateral control of two 6-DOF robot arms using bare hands and a webcam: MediaPipe + One Euro Filter + MoveIt 2 IK, end-to-end under 50 ms.
-              </p>
-              <a class="card__link" href="Projects/dual-arm-teleop.html">View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">AutoBot: Autonomous Car Navigation System</h3>
-              <p class="card__desc">
-                Built an autonomous vehicle using LiDAR + ROS2 on Raspberry Pi: sensor fusion,
-                SLAM, planning, and control with end-to-end latency under 100 ms.
-              </p>
-              <a class="card__link" href="Projects/autobot.html">View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Visual SLAM with Object-Aware Mapping</h3>
-              <p class="card__desc">
-                Integrated ORB-SLAM3 and YOLOv8-seg for real-time semantic mapping; 3–5cm
-                localization error at 18 FPS on KITTI and TUM with 100% static and 92% dynamic
-                object annotation.
-              </p>
-              <a class="card__link" href="Projects/vslam" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Photorealistic Sensor Sim + Perception Benchmark</h3>
-              <p class="card__desc">
-                Isaac Sim synthetic data pipeline with domain randomization, trains YOLOv8 on
-                sim-only data and benchmarks zero-shot transfer to real camera footage, quantifying
-                sim-to-real mAP gap.
-              </p>
-              <a class="card__link" href="Projects/sensor-sim" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">RL Locomotion Control</h3>
-              <p class="card__desc">
-                Trained SAC agent on MuJoCo HalfCheetah-v5 to mean reward 7,648 with 85%+ success
-                over 1M timesteps; deployed trained policy with sub-10ms GPU inference latency.
-              </p>
-              <a class="card__link" href="Projects/rl-locomotion" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Physics-Accurate Contact Simulation</h3>
-              <p class="card__desc">
-                MuJoCo contact-rich manipulation environment with calibrated stiffness, damping,
-                and friction coefficients validated against real robot measurements; domain
-                randomization over contact parameters for policy transfer evaluation.
-              </p>
-              <a class="card__link" href="Projects/contact-sim" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Multi-Camera Extrinsic Calibration Pipeline</h3>
-              <p class="card__desc">
-                Production-grade multi-camera calibration system using ChArUco boards fusing 3+
-                streams into a unified 3D point cloud, with real-time object detection and pose
-                estimation layered on top.
-              </p>
-              <a class="card__link" href="Projects/multi-cam-calibration" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">VLA Fine-Tuning on Bimanual Teleop Data</h3>
-              <p class="card__desc">
-                LoRA fine-tuned SmolVLA (LeRobot) on the RoboTwin bimanual benchmark (14-DoF),
-                raising average success on 10 held-out tasks from 9% zero-shot to 61% at 45ms per
-                8-step action chunk on an RTX 4090; a residual PPO correction lifted the hardest
-                tasks from 48% to 67%.
-              </p>
-              <a class="card__link" href="Projects/vla-finetuning" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Humanoid Locomotion RL</h3>
-              <p class="card__desc">
-                Trained a PPO walking policy with 2,048 parallel environments in ~45 minutes,
-                reaching 0.08 m/s velocity-tracking error at 1.0 m/s commanded speed; domain
-                randomization cut the fall rate under 120N pushes from 31% to 4%.
-              </p>
-              <a class="card__link" href="Projects/humanoid-locomotion" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Action-Conditioned World Model for Manipulation</h3>
-              <p class="card__desc">
-                Dreamer-style RSSM (~8M params) trained on a single laptop GPU, reaching 0.89 SSIM
-                at a 5-step horizon and 76% task success with CEM planning; a policy trained in
-                imagined rollouts hit 80% success in 150k env steps, a 4.3x sample-efficiency gain
-                over model-free SAC.
-              </p>
-              <a class="card__link" href="Projects/world-model-manipulation" data-coming-soon>View Project</a>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Self-Supervised Visual Pretraining for Manipulation</h3>
-              <p class="card__desc">
-                VIP-style pretraining of a ResNet-18 encoder on egocentric video; with the encoder
-                frozen, behavior cloning reached 64% success at 25 demonstrations vs. 38% for an
-                ImageNet backbone, and linear-probe pose R² of 0.71 vs. 0.52.
-              </p>
-              <a class="card__link" href="Projects/visual-pretraining" data-coming-soon>View Project</a>
-            </article>
           </div>
         </div>
       </section>

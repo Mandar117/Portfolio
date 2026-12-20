@@ -213,12 +213,36 @@ body{
 }
 .section--muted{ background: var(--bg-muted); }
 
+/* ── PROJECT FILTER TABS ── */
+.filter-tabs{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 42px;
+}
+.filter-tab{
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+  background: var(--card);
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  padding: 10px 22px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.filter-tab:hover{ border-color: #111; }
+.filter-tab.active{ background: #111; color: #fff; }
+
 /* ── PROJECT CARDS ── */
 .cards{
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
 }
+.card[hidden]{ display: none; }
 
 .card{
   background: var(--card);
@@ -369,10 +393,6 @@ body{
 @media (max-width: 560px){
   .cards{ grid-template-columns: 1fr; }
   .nav{ gap: 8px; }
-}
-
-#projects {
-  scroll-margin-top: 60px;
 }
 
 /* ── COMING SOON TOAST ── */
